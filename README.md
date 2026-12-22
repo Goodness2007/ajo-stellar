@@ -1,5 +1,7 @@
 # ⭕ Ajo on Stellar
 
+**Live demo (testnet):** https://goodness2007.github.io/ajo-stellar/
+
 **A rotating savings circle (ajo · esusu · chama · tontine) where a Soroban smart contract, not a trusted collector, holds the money.**
 
 Built for **Stellar Hacks: Full Orbit** (DoraHacks). Everything here runs on **Stellar testnet**. No mainnet, no real funds.
