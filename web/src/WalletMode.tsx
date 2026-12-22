@@ -22,7 +22,7 @@ import {
   type Signer,
 } from "./ajo";
 import { ActivityLog, useActivity } from "./ActivityLog";
-import { CircleView } from "./CircleView";
+import { CircleSkeleton, CircleView } from "./CircleView";
 import { useCircle } from "./useCircle";
 
 /** Wrap Freighter as an SDK signer for `address`. */
@@ -57,7 +57,7 @@ export function WalletMode() {
       await fn();
       await refresh();
     } catch (e) {
-      log(`${label} failed: ${explainError(e)}`, "err");
+      log(explainError(e), "err", undefined, `${label} didn't go through`);
     } finally {
       setBusy(null);
     }
@@ -66,10 +66,10 @@ export function WalletMode() {
   const connect = () =>
     step("Connect", async () => {
       const c = await freighter.isConnected();
-      if (!c.isConnected) throw new Error("Freighter not found. Install it from freighter.app, or use Demo mode.");
+      if (!c.isConnected) throw new Error("We couldn't find Freighter in this browser. Install it from freighter.app, or try Demo mode instead.");
       const net = await freighter.getNetworkDetails();
       if (net.networkPassphrase && net.networkPassphrase !== NETWORK_PASSPHRASE)
-        throw new Error(`Freighter is on ${net.network}. Switch it to TESTNET first.`);
+        throw new Error(`Freighter is set to ${net.network}. Switch it to Testnet in Freighter's settings, then connect again.`);
       const r = await freighter.requestAccess();
       if (r.error || !r.address) throw new Error(r.error?.message ?? "Access denied");
       setAddress(r.address);
@@ -79,16 +79,18 @@ export function WalletMode() {
   if (!address) {
     return (
       <>
-        <div className="card">
+        <section className="card setup-simple">
+          <div className="eyebrow">Freighter · testnet</div>
           <h3>Use your own wallet</h3>
           <p>
             Connect <a href="https://www.freighter.app" target="_blank" rel="noreferrer">Freighter</a> set to{" "}
             <b>Testnet</b>. Circles here save in test XLM, so any friendbot-funded testnet account can join.
           </p>
-          <button className="primary" disabled={!!busy} onClick={connect}>
-            Connect Freighter
+          <p className="muted small">Transactions are signed inside Freighter. This app never sees your key.</p>
+          <button className="btn btn-primary" disabled={!!busy} onClick={connect}>
+            {busy ? <><span className="spinner" /> Connecting…</> : "Connect Freighter"}
           </button>
-        </div>
+        </section>
         <ActivityLog entries={entries} />
       </>
     );
@@ -101,10 +103,11 @@ export function WalletMode() {
 
   return (
     <>
-      <div className="card">
-        <p>
-          Connected as <code>{short(address)}</code>{" "}
+      <section className="card">
+        <p className="connected">
+          <span className="dot-ok" /> Connected as <code>{short(address)}</code>{" "}
           <button
+            className="btn btn-ghost btn-sm"
             disabled={!!busy}
             onClick={() =>
               step("Friendbot", async () => {
@@ -135,7 +138,7 @@ export function WalletMode() {
               </label>
             </div>
             <button
-              className="primary"
+              className="btn btn-primary"
               disabled={!!busy}
               onClick={() =>
                 step("Create circle", async () => {
@@ -148,7 +151,7 @@ export function WalletMode() {
                     members: [address, ...rest],
                     roundPeriodSecs: period,
                   });
-                  log(`Created circle #${result}`, "ok", hash);
+                  log(`Created circle #${result} with ${rest.length + 1} members`, "ok", hash, `Circle #${result} is live`);
                   setCircleId(result);
                 })
               }
@@ -163,18 +166,20 @@ export function WalletMode() {
                 Circle id
                 <input value={openId} onChange={(e) => setOpenId(e.target.value)} placeholder="0" />
               </label>
-              <button disabled={!openId} onClick={() => setCircleId(Number(openId))}>
+              <button className="btn btn-secondary" disabled={!openId} onClick={() => setCircleId(Number(openId))}>
                 Open
               </button>
             </div>
           </div>
         </div>
-      </div>
+      </section>
 
+      {circleId !== null && !state && <CircleSkeleton label={`Reading circle #${circleId} from testnet…`} />}
       {state && (
-        <div className="card actions">
+        <section className="card controls">
+          <div className="controls-buttons">
           <button
-            className="primary"
+            className="btn btn-primary"
             disabled={!!busy || !isMember || paid || done}
             onClick={() =>
               step("Contribute", async () => {
@@ -186,7 +191,7 @@ export function WalletMode() {
             {isMember ? (paid ? "You've paid this round" : "Pay my contribution") : "Not a member"}
           </button>
           <button
-            className="primary"
+            className="btn btn-gold-outline"
             disabled={!!busy || done}
             onClick={() =>
               step("Payout", async () => {
@@ -197,8 +202,13 @@ export function WalletMode() {
           >
             Trigger payout
           </button>
-          {busy && <span className="muted">⏳ {busy}…</span>}
-        </div>
+          {busy && (
+            <span className="busy">
+              <span className="spinner" /> {busy}…
+            </span>
+          )}
+          </div>
+        </section>
       )}
       {state && <CircleView state={state} names={{ [address]: "You" }} />}
       <ActivityLog entries={entries} />

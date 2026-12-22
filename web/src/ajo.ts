@@ -88,34 +88,46 @@ export interface Reputation {
   score: number;
 }
 
-/** Contract error codes, mirroring `Error` in types.rs. */
-const ERRORS: Record<number, string> = {
-  1: "Circle not found",
-  2: "Contribution must be greater than zero",
-  3: "Round period must be greater than zero",
-  4: "A circle needs at least two members",
-  5: "Too many members (max 50)",
-  6: "The same address appears twice",
-  7: "This address is not a member of the circle",
-  8: "Already contributed this round",
-  9: "Round not ready: not everyone has paid and the round period has not ended",
-  10: "This circle has completed all its rounds",
-  11: "Round not found",
+/**
+ * Contract error codes, mirroring `Error` in types.rs, in plain English.
+ * `match` recognises the SDK's decoded form (the spec doc comment or the
+ * variant name) so both raw and decoded errors map to the same sentence.
+ */
+const ERRORS: Record<number, { text: string; match: RegExp }> = {
+  1: { text: "We couldn't find that circle. Check the circle number and try again.", match: /CircleNotFound|No circle with this id/i },
+  2: { text: "The contribution has to be more than zero.", match: /InvalidContribution|Contribution must be greater/i },
+  3: { text: "Each round needs to last at least one second.", match: /InvalidPeriod|Round period must be greater/i },
+  4: { text: "A circle needs at least two members.", match: /TooFewMembers|at least two members/i },
+  5: { text: "That's too many members. A circle can have up to 50.", match: /TooManyMembers|More than `?MAX_MEMBERS/i },
+  6: { text: "The same person is listed twice. Each member can appear only once.", match: /DuplicateMember|appears twice/i },
+  7: { text: "This wallet isn't a member of the circle, so it can't pay in.", match: /NotMember|not a member of this circle/i },
+  8: { text: "Already paid this round. Each member pays once per round.", match: /AlreadyContributed|already paid in the current round/i },
+  9: {
+    text: "Payout not ready yet: not everybody has paid and the round's time isn't up. The contract refused to pay early.",
+    match: /RoundNotReady|Not everybody has paid and the round period/i,
+  },
+  10: { text: "This circle has finished all its rounds. Start a new one to keep saving.", match: /CircleCompleted|finished all its rounds/i },
+  11: { text: "That round hasn't started yet.", match: /RoundNotFound|No such round/i },
 };
 
 /**
- * Turn SDK / host errors into a readable sentence. The SDK already maps typed
- * contract errors to their doc comments from the contract spec; raw host
- * errors (`Error(Contract, #n)`) are mapped here as a fallback.
+ * Turn SDK / host / network errors into a friendly sentence. Typed contract
+ * errors are matched by code (`Error(Contract, #n)`) or by their decoded
+ * message; common network and balance failures get plain-English copy too.
  */
 export function explainError(e: unknown): string {
   const msg = e instanceof Error ? e.message : String(e);
   const m = msg.match(/Error\(Contract, #(\d+)\)/);
-  if (m) return ERRORS[Number(m[1])] ?? `Contract error #${m[1]}`;
-  if (/resulting balance is not within the allowed range|balance is not sufficient/i.test(msg))
-    return "Insufficient token balance";
-  if (/trustline entry is missing/i.test(msg)) return "This account has no trustline for the token";
-  return msg.length > 300 ? msg.slice(0, 300) + "…" : msg;
+  if (m) return ERRORS[Number(m[1])]?.text ?? `The contract refused this (error #${m[1]}).`;
+  for (const { text, match } of Object.values(ERRORS)) if (match.test(msg)) return text;
+  if (/resulting balance is not within the allowed range|balance is not sufficient|insufficient/i.test(msg))
+    return "Not enough balance to pay this. Top up with friendbot (testnet) and try again.";
+  if (/trustline entry is missing/i.test(msg)) return "This account can't hold the circle's token yet (no trustline).";
+  if (/friendbot/i.test(msg)) return "The testnet faucet (friendbot) is busy right now. Give it a few seconds and try again.";
+  if (/failed to fetch|networkerror|network error|ECONN|timeout|timed out/i.test(msg))
+    return "Couldn't reach Stellar testnet. Check your connection and try again in a moment.";
+  if (/user declined|rejected|denied/i.test(msg)) return "The request was cancelled in your wallet.";
+  return msg.length > 220 ? msg.slice(0, 220) + "…" : msg;
 }
 
 // --------------------------------------------------------------------------

@@ -1,4 +1,4 @@
-# ⭕ Ajo on Stellar
+# Ajo on Stellar
 
 **Live demo (testnet):** https://goodness2007.github.io/ajo-stellar/
 
@@ -6,7 +6,21 @@
 
 Built for **Stellar Hacks: Full Orbit** (DoraHacks). Everything here runs on **Stellar testnet**. No mainnet, no real funds.
 
-![Demo mode](docs/screenshot-demo.png)
+**Save together. Get paid on time. No collector to trust.**
+
+![Ajo on Stellar: hero](docs/screenshot-hero.png)
+
+### Screenshots
+
+| Demo mode: a live circle on testnet | Recorded run: circle #0, one missed payment |
+| --- | --- |
+| ![Demo mode: ring of members, round clock, members table and activity feed; the contract has just refused an early payout](docs/screenshot-demo.png) | ![Recorded run: completed circle with Bayo's missed payment and every transaction linked to stellar.expert](docs/screenshot-recorded.png) |
+
+**Mobile (iPhone, 390 px):** the members table becomes cards.
+
+![Mobile at 390px: hero, circle ring and member cards](docs/screenshot-mobile.png)
+
+All screenshots are of the real app talking to Stellar testnet (captured with headless Chromium via Playwright).
 
 ---
 
