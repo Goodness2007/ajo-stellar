@@ -1,0 +1,29 @@
+{
+  "name": "ajo-stellar-web",
+  "version": "0.1.0",
+  "description": "Web app for Ajo on Stellar (testnet)",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "tsc -p . && vite build",
+    "preview": "vite preview --host",
+    "typecheck": "tsc -p .",
+    "e2e": "vite-node scripts/e2e.ts"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@stellar/freighter-api": "^6.0.2",
+    "@stellar/stellar-sdk": "^17.5.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5",
+    "vite-node": "^6.0.0"
+  },
+  "private": true,
+  "type": "module"
+}
