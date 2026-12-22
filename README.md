@@ -22,6 +22,19 @@ Built for **Stellar Hacks: Full Orbit** (DoraHacks). Everything here runs on **S
 
 All screenshots are of the real app talking to Stellar testnet (captured with headless Chromium via Playwright).
 
+### Demo video
+
+A 4-minute walkthrough of the live app on testnet (1920x1080, silent, burned-in captions): three friends, a real circle, an early payout the contract refuses, a missed payment, and payouts to the right member with explorer proof. Chapters are in [`media/chapters.txt`](media/chapters.txt); thumbnail in [`media/thumbnail.png`](media/thumbnail.png). The mp4 itself (`media/ajo_demo.mp4`) is not committed (`media/*.mp4` is gitignored); it is attached to the submission.
+
+On-chain proof from the recorded video run (circle #12, test XLM, 60 s rounds):
+
+| Step | Transaction |
+| --- | --- |
+| Circle #12 created | [cf4d583a…](https://stellar.expert/explorer/testnet/tx/cf4d583a8baffb7e14c65e9de3ace1b09de3328dc8480578939fe1fdb16c522d) |
+| Round 1 payout: 30 XLM to Adaeze | [7be0d987…](https://stellar.expert/explorer/testnet/tx/7be0d9873962a501447365ebce802d531775b7a633a2fd2265198ce770f1969c) |
+| Round 2 payout after the deadline: 20 XLM to Bayo, Chidi's miss recorded | [581109d2…](https://stellar.expert/explorer/testnet/tx/581109d24c8f007fb4b576d641be616b3cfb3b592e7f028f77991a083b29a613) |
+| Round 3 payout: 30 XLM to Chidi, circle completed | [9daa896c…](https://stellar.expert/explorer/testnet/tx/9daa896cecf0478e7b34d9371f1727b3acae0c59a4807d3dddcf280f81a21b8e) |
+
 ---
 
 ## The problem: the ajo collector

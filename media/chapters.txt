@@ -1,0 +1,18 @@
+Ajo on Stellar: demo video chapters
+Total length 4:04 (1920x1080, 30 fps, silent)
+
+0:00 Intro
+0:06 The problem: collectors who disappear
+0:20 What Ajo on Stellar is
+0:32 Creating a circle
+1:07 Members pay in
+1:24 The contract refuses an early payout
+1:58 A missed payment and reputation
+2:39 Payout to the right member, proof on stellar.expert
+3:27 Architecture: Soroban contract, events, reputation
+3:42 Roadmap (not built yet)
+3:55 Outro: repo and live demo
+
+Everything shown runs on Stellar testnet with test XLM. No mainnet, no real funds.
+Live app: https://goodness2007.github.io/ajo-stellar/
+Source: https://github.com/Goodness2007/ajo-stellar

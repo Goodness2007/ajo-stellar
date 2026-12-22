@@ -8,3 +8,6 @@ dist/
 .stellar/
 *.secret
 test_snapshots/
+
+# Demo video renders (large binaries; published separately)
+media/*.mp4
