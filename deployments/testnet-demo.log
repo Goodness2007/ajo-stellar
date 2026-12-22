@@ -1,0 +1,159 @@
+### trustline adaeze
+ℹ️  Signing transaction: 632dfce3cade52b100b0d72f9b9a88ab0fb948c929e73be7773d7578e693ebd2
+
+
+### fund adaeze
+ℹ️  Signing transaction: 9c1989f36d778e540549a7f2bdfce6a3282be5beacc3c12203dcb8b55d75f105
+
+
+### trustline bayo
+ℹ️  Signing transaction: 2923a8633b9d059a075148f8afa88cb1b32fc59a8afc408430f3c526904d6eaf
+
+
+### fund bayo
+ℹ️  Signing transaction: 4cc3cc90c05b802c4f8af9bb2240564cf2683ff01a783dd5cd72ab8a520a17ac
+
+
+### trustline chidi
+ℹ️  Signing transaction: 91064836ee6741181a9de2a42970ae70795c62391df1acc57d9b19da95204da1
+
+
+### fund chidi
+ℹ️  Signing transaction: d943f89fd0ec5de2adf423080699c454ffb4fa154968b124668640e159d8236d
+
+
+### deploy ajo
+ℹ️  Uploading contract WASM…
+ℹ️  Skipping install because wasm already installed
+ℹ️  Deploying contract using wasm hash e5d4e6673d446eb01ebe748263c3780eaa5372c55d39e486ba682a7207b23349
+ℹ️  Simulating transaction…
+ℹ️  Signing transaction: 6daaea7687f977a7f13aa00e050f073123dd5696cda234fc16f3013be0bd74c2
+🌎 Sending transaction…
+✅ Transaction submitted successfully!
+🔗 https://stellar.expert/explorer/testnet/tx/6daaea7687f977a7f13aa00e050f073123dd5696cda234fc16f3013be0bd74c2
+🔗 https://lab.stellar.org/r/testnet/contract/CBS5RNTWPW4X46C5FTOYTEJHXBE4CTHBYJMTUEL5G2XSS7XCEP65WHQZ
+✅ Deployed!
+⚠️  Overwriting existing alias 'ajo' that currently links to contract ID: CAB3JGZXGUBHVQO37FYQM6S6TUGER3QR7N2WDBHCFNAJNN3AJ3LCS2YA
+CBS5RNTWPW4X46C5FTOYTEJHXBE4CTHBYJMTUEL5G2XSS7XCEP65WHQZ
+
+### create_circle
+ℹ️  Simulating transaction…
+ℹ️  Signing transaction: 15afff0a70dc44be18ff9bc1507c3b42e0c17d0a517c291523a689a446f227df
+🌎 Sending transaction…
+✅ Transaction submitted successfully!
+🔗 https://stellar.expert/explorer/testnet/tx/15afff0a70dc44be18ff9bc1507c3b42e0c17d0a517c291523a689a446f227df
+📅 CBS5RNTWPW4X46C5FTOYTEJHXBE4CTHBYJMTUEL5G2XSS7XCEP65WHQZ - Success - Event: CircleCreated (circle_created), circle_id: 0, admin: "GDMBTUKKX5F7X7LJ436JUMEGC7YEHGUUCVUXNQARLYDWJQXHIXJXZE7W", members: 3, contribution: "100000000", round_period_secs: 90
+0
+
+### round 0 contribute adaeze
+ℹ️  Simulating transaction…
+ℹ️  Signing transaction: e575074ef4b69a4e3b210f1c784708cf00268cfc07e65c5b8b5898393f55b32e
+🌎 Sending transaction…
+✅ Transaction submitted successfully!
+🔗 https://stellar.expert/explorer/testnet/tx/e575074ef4b69a4e3b210f1c784708cf00268cfc07e65c5b8b5898393f55b32e
+📅 CDKPTFGSSC4WUAD3J43LVLXX3ZRXAIJXFZ22JB77WA6USJQF6EVDNTHD - Success - Event: [{"symbol":"transfer"},{"address":"GBB5RGFA47CADGWLYBCIKUEL2JRW6W53DWNNCOXRUMYJPFDKV7AR7TFJ"},{"address":"CBS5RNTWPW4X46C5FTOYTEJHXBE4CTHBYJMTUEL5G2XSS7XCEP65WHQZ"},{"string":"TUSDC:GBK7MYJDXBZVTA2ZELL5EZ4YK4Q6UUB6V7FZS3J257LRCCWWL2SBNL6J"}] = {"i128":"100000000"}
+📅 CBS5RNTWPW4X46C5FTOYTEJHXBE4CTHBYJMTUEL5G2XSS7XCEP65WHQZ - Success - Event: Contributed (contributed), circle_id: 0, member: "GBB5RGFA47CADGWLYBCIKUEL2JRW6W53DWNNCOXRUMYJPFDKV7AR7TFJ", round: 0, amount: "100000000", pot: "100000000"
+null
+
+### round 0 contribute bayo
+ℹ️  Simulating transaction…
+ℹ️  Signing transaction: 4280031f6cc2ce768c55b783f8b41895553fd6d1f5a94d3236fdd9f393f4e405
+🌎 Sending transaction…
+✅ Transaction submitted successfully!
+🔗 https://stellar.expert/explorer/testnet/tx/4280031f6cc2ce768c55b783f8b41895553fd6d1f5a94d3236fdd9f393f4e405
+📅 CDKPTFGSSC4WUAD3J43LVLXX3ZRXAIJXFZ22JB77WA6USJQF6EVDNTHD - Success - Event: [{"symbol":"transfer"},{"address":"GCH4CHSETWZDLUGXYYVRZ2F5A5BAZQJDPZKURIHSDIPD5QT4R6WNK77I"},{"address":"CBS5RNTWPW4X46C5FTOYTEJHXBE4CTHBYJMTUEL5G2XSS7XCEP65WHQZ"},{"string":"TUSDC:GBK7MYJDXBZVTA2ZELL5EZ4YK4Q6UUB6V7FZS3J257LRCCWWL2SBNL6J"}] = {"i128":"100000000"}
+📅 CBS5RNTWPW4X46C5FTOYTEJHXBE4CTHBYJMTUEL5G2XSS7XCEP65WHQZ - Success - Event: Contributed (contributed), circle_id: 0, member: "GCH4CHSETWZDLUGXYYVRZ2F5A5BAZQJDPZKURIHSDIPD5QT4R6WNK77I", round: 0, amount: "100000000", pot: "200000000"
+null
+
+### round 0 contribute chidi
+ℹ️  Simulating transaction…
+ℹ️  Signing transaction: 0c38d8f5ee54fef4cbb6d7eff6848e83719f553b3d8e2fa1390d63ee71349135
+🌎 Sending transaction…
+✅ Transaction submitted successfully!
+🔗 https://stellar.expert/explorer/testnet/tx/0c38d8f5ee54fef4cbb6d7eff6848e83719f553b3d8e2fa1390d63ee71349135
+📅 CDKPTFGSSC4WUAD3J43LVLXX3ZRXAIJXFZ22JB77WA6USJQF6EVDNTHD - Success - Event: [{"symbol":"transfer"},{"address":"GB5XZ4RC3QLH3DUZEJBZ7BRXQQ64XV2HXOMRP7ECXNDQF7XH5PABAVX4"},{"address":"CBS5RNTWPW4X46C5FTOYTEJHXBE4CTHBYJMTUEL5G2XSS7XCEP65WHQZ"},{"string":"TUSDC:GBK7MYJDXBZVTA2ZELL5EZ4YK4Q6UUB6V7FZS3J257LRCCWWL2SBNL6J"}] = {"i128":"100000000"}
+📅 CBS5RNTWPW4X46C5FTOYTEJHXBE4CTHBYJMTUEL5G2XSS7XCEP65WHQZ - Success - Event: Contributed (contributed), circle_id: 0, member: "GB5XZ4RC3QLH3DUZEJBZ7BRXQQ64XV2HXOMRP7ECXNDQF7XH5PABAVX4", round: 0, amount: "100000000", pot: "300000000"
+null
+
+### round 0 payout
+ℹ️  Simulating transaction…
+ℹ️  Signing transaction: 7591908435b174a7dea699df6055ac0f28a9bd570732141eec7f67b42fac19a1
+🌎 Sending transaction…
+✅ Transaction submitted successfully!
+🔗 https://stellar.expert/explorer/testnet/tx/7591908435b174a7dea699df6055ac0f28a9bd570732141eec7f67b42fac19a1
+📅 CDKPTFGSSC4WUAD3J43LVLXX3ZRXAIJXFZ22JB77WA6USJQF6EVDNTHD - Success - Event: [{"symbol":"transfer"},{"address":"CBS5RNTWPW4X46C5FTOYTEJHXBE4CTHBYJMTUEL5G2XSS7XCEP65WHQZ"},{"address":"GBB5RGFA47CADGWLYBCIKUEL2JRW6W53DWNNCOXRUMYJPFDKV7AR7TFJ"},{"string":"TUSDC:GBK7MYJDXBZVTA2ZELL5EZ4YK4Q6UUB6V7FZS3J257LRCCWWL2SBNL6J"}] = {"i128":"300000000"}
+📅 CBS5RNTWPW4X46C5FTOYTEJHXBE4CTHBYJMTUEL5G2XSS7XCEP65WHQZ - Success - Event: PaidOut (paid_out), circle_id: 0, recipient: "GBB5RGFA47CADGWLYBCIKUEL2JRW6W53DWNNCOXRUMYJPFDKV7AR7TFJ", round: 0, amount: "300000000"
+"300000000"
+
+### round 1 contribute adaeze
+ℹ️  Simulating transaction…
+ℹ️  Signing transaction: 95a3ffb8a594680db4f53720f79734fe90cc51b29f14949343b570a3b277b6b6
+🌎 Sending transaction…
+✅ Transaction submitted successfully!
+🔗 https://stellar.expert/explorer/testnet/tx/95a3ffb8a594680db4f53720f79734fe90cc51b29f14949343b570a3b277b6b6
+📅 CDKPTFGSSC4WUAD3J43LVLXX3ZRXAIJXFZ22JB77WA6USJQF6EVDNTHD - Success - Event: [{"symbol":"transfer"},{"address":"GBB5RGFA47CADGWLYBCIKUEL2JRW6W53DWNNCOXRUMYJPFDKV7AR7TFJ"},{"address":"CBS5RNTWPW4X46C5FTOYTEJHXBE4CTHBYJMTUEL5G2XSS7XCEP65WHQZ"},{"string":"TUSDC:GBK7MYJDXBZVTA2ZELL5EZ4YK4Q6UUB6V7FZS3J257LRCCWWL2SBNL6J"}] = {"i128":"100000000"}
+📅 CBS5RNTWPW4X46C5FTOYTEJHXBE4CTHBYJMTUEL5G2XSS7XCEP65WHQZ - Success - Event: Contributed (contributed), circle_id: 0, member: "GBB5RGFA47CADGWLYBCIKUEL2JRW6W53DWNNCOXRUMYJPFDKV7AR7TFJ", round: 1, amount: "100000000", pot: "100000000"
+null
+
+### round 1 contribute bayo
+ℹ️  Simulating transaction…
+ℹ️  Signing transaction: 5338112305c0f61578e29d2ecabeaf02ed362ed0aec3794a4f34a6bd90b45cd5
+🌎 Sending transaction…
+✅ Transaction submitted successfully!
+🔗 https://stellar.expert/explorer/testnet/tx/5338112305c0f61578e29d2ecabeaf02ed362ed0aec3794a4f34a6bd90b45cd5
+📅 CDKPTFGSSC4WUAD3J43LVLXX3ZRXAIJXFZ22JB77WA6USJQF6EVDNTHD - Success - Event: [{"symbol":"transfer"},{"address":"GCH4CHSETWZDLUGXYYVRZ2F5A5BAZQJDPZKURIHSDIPD5QT4R6WNK77I"},{"address":"CBS5RNTWPW4X46C5FTOYTEJHXBE4CTHBYJMTUEL5G2XSS7XCEP65WHQZ"},{"string":"TUSDC:GBK7MYJDXBZVTA2ZELL5EZ4YK4Q6UUB6V7FZS3J257LRCCWWL2SBNL6J"}] = {"i128":"100000000"}
+📅 CBS5RNTWPW4X46C5FTOYTEJHXBE4CTHBYJMTUEL5G2XSS7XCEP65WHQZ - Success - Event: Contributed (contributed), circle_id: 0, member: "GCH4CHSETWZDLUGXYYVRZ2F5A5BAZQJDPZKURIHSDIPD5QT4R6WNK77I", round: 1, amount: "100000000", pot: "200000000"
+null
+
+### round 1 contribute chidi
+ℹ️  Simulating transaction…
+ℹ️  Signing transaction: db0abe49f27360f7877bab0cd90400926bbf98c1efb51b6b232f67a6c90022a8
+🌎 Sending transaction…
+✅ Transaction submitted successfully!
+🔗 https://stellar.expert/explorer/testnet/tx/db0abe49f27360f7877bab0cd90400926bbf98c1efb51b6b232f67a6c90022a8
+📅 CDKPTFGSSC4WUAD3J43LVLXX3ZRXAIJXFZ22JB77WA6USJQF6EVDNTHD - Success - Event: [{"symbol":"transfer"},{"address":"GB5XZ4RC3QLH3DUZEJBZ7BRXQQ64XV2HXOMRP7ECXNDQF7XH5PABAVX4"},{"address":"CBS5RNTWPW4X46C5FTOYTEJHXBE4CTHBYJMTUEL5G2XSS7XCEP65WHQZ"},{"string":"TUSDC:GBK7MYJDXBZVTA2ZELL5EZ4YK4Q6UUB6V7FZS3J257LRCCWWL2SBNL6J"}] = {"i128":"100000000"}
+📅 CBS5RNTWPW4X46C5FTOYTEJHXBE4CTHBYJMTUEL5G2XSS7XCEP65WHQZ - Success - Event: Contributed (contributed), circle_id: 0, member: "GB5XZ4RC3QLH3DUZEJBZ7BRXQQ64XV2HXOMRP7ECXNDQF7XH5PABAVX4", round: 1, amount: "100000000", pot: "300000000"
+null
+
+### round 1 payout
+ℹ️  Simulating transaction…
+ℹ️  Signing transaction: 8776b6e0bdf0d623816c94c8fe1c81a2955b5b4d18a054af611b70ea238ab9c1
+🌎 Sending transaction…
+✅ Transaction submitted successfully!
+🔗 https://stellar.expert/explorer/testnet/tx/8776b6e0bdf0d623816c94c8fe1c81a2955b5b4d18a054af611b70ea238ab9c1
+📅 CDKPTFGSSC4WUAD3J43LVLXX3ZRXAIJXFZ22JB77WA6USJQF6EVDNTHD - Success - Event: [{"symbol":"transfer"},{"address":"CBS5RNTWPW4X46C5FTOYTEJHXBE4CTHBYJMTUEL5G2XSS7XCEP65WHQZ"},{"address":"GCH4CHSETWZDLUGXYYVRZ2F5A5BAZQJDPZKURIHSDIPD5QT4R6WNK77I"},{"string":"TUSDC:GBK7MYJDXBZVTA2ZELL5EZ4YK4Q6UUB6V7FZS3J257LRCCWWL2SBNL6J"}] = {"i128":"300000000"}
+📅 CBS5RNTWPW4X46C5FTOYTEJHXBE4CTHBYJMTUEL5G2XSS7XCEP65WHQZ - Success - Event: PaidOut (paid_out), circle_id: 0, recipient: "GCH4CHSETWZDLUGXYYVRZ2F5A5BAZQJDPZKURIHSDIPD5QT4R6WNK77I", round: 1, amount: "300000000"
+"300000000"
+
+### round 2 contribute adaeze
+ℹ️  Simulating transaction…
+ℹ️  Signing transaction: ced96d8d89a8910e72f944c762d36b94d29dbe3f0fa751b637c9fd40a31199be
+🌎 Sending transaction…
+✅ Transaction submitted successfully!
+🔗 https://stellar.expert/explorer/testnet/tx/ced96d8d89a8910e72f944c762d36b94d29dbe3f0fa751b637c9fd40a31199be
+📅 CDKPTFGSSC4WUAD3J43LVLXX3ZRXAIJXFZ22JB77WA6USJQF6EVDNTHD - Success - Event: [{"symbol":"transfer"},{"address":"GBB5RGFA47CADGWLYBCIKUEL2JRW6W53DWNNCOXRUMYJPFDKV7AR7TFJ"},{"address":"CBS5RNTWPW4X46C5FTOYTEJHXBE4CTHBYJMTUEL5G2XSS7XCEP65WHQZ"},{"string":"TUSDC:GBK7MYJDXBZVTA2ZELL5EZ4YK4Q6UUB6V7FZS3J257LRCCWWL2SBNL6J"}] = {"i128":"100000000"}
+📅 CBS5RNTWPW4X46C5FTOYTEJHXBE4CTHBYJMTUEL5G2XSS7XCEP65WHQZ - Success - Event: Contributed (contributed), circle_id: 0, member: "GBB5RGFA47CADGWLYBCIKUEL2JRW6W53DWNNCOXRUMYJPFDKV7AR7TFJ", round: 2, amount: "100000000", pot: "100000000"
+null
+
+### round 2 contribute chidi
+ℹ️  Simulating transaction…
+ℹ️  Signing transaction: df8129f66d8543874d9fc2e0885a9d7942f7c9e90ad6a85c040df38a23e29154
+🌎 Sending transaction…
+✅ Transaction submitted successfully!
+🔗 https://stellar.expert/explorer/testnet/tx/df8129f66d8543874d9fc2e0885a9d7942f7c9e90ad6a85c040df38a23e29154
+📅 CDKPTFGSSC4WUAD3J43LVLXX3ZRXAIJXFZ22JB77WA6USJQF6EVDNTHD - Success - Event: [{"symbol":"transfer"},{"address":"GB5XZ4RC3QLH3DUZEJBZ7BRXQQ64XV2HXOMRP7ECXNDQF7XH5PABAVX4"},{"address":"CBS5RNTWPW4X46C5FTOYTEJHXBE4CTHBYJMTUEL5G2XSS7XCEP65WHQZ"},{"string":"TUSDC:GBK7MYJDXBZVTA2ZELL5EZ4YK4Q6UUB6V7FZS3J257LRCCWWL2SBNL6J"}] = {"i128":"100000000"}
+📅 CBS5RNTWPW4X46C5FTOYTEJHXBE4CTHBYJMTUEL5G2XSS7XCEP65WHQZ - Success - Event: Contributed (contributed), circle_id: 0, member: "GB5XZ4RC3QLH3DUZEJBZ7BRXQQ64XV2HXOMRP7ECXNDQF7XH5PABAVX4", round: 2, amount: "100000000", pot: "200000000"
+null
+
+### round 2 payout (after deadline)
+ℹ️  Simulating transaction…
+ℹ️  Signing transaction: 94505944cf4f6b34292995d8137ce115ebfd79b4667fe9308dc1bbcf70f9da7f
+🌎 Sending transaction…
+✅ Transaction submitted successfully!
+🔗 https://stellar.expert/explorer/testnet/tx/94505944cf4f6b34292995d8137ce115ebfd79b4667fe9308dc1bbcf70f9da7f
+📅 CBS5RNTWPW4X46C5FTOYTEJHXBE4CTHBYJMTUEL5G2XSS7XCEP65WHQZ - Success - Event: Missed (missed), circle_id: 0, member: "GCH4CHSETWZDLUGXYYVRZ2F5A5BAZQJDPZKURIHSDIPD5QT4R6WNK77I", round: 2
+📅 CDKPTFGSSC4WUAD3J43LVLXX3ZRXAIJXFZ22JB77WA6USJQF6EVDNTHD - Success - Event: [{"symbol":"transfer"},{"address":"CBS5RNTWPW4X46C5FTOYTEJHXBE4CTHBYJMTUEL5G2XSS7XCEP65WHQZ"},{"address":"GB5XZ4RC3QLH3DUZEJBZ7BRXQQ64XV2HXOMRP7ECXNDQF7XH5PABAVX4"},{"string":"TUSDC:GBK7MYJDXBZVTA2ZELL5EZ4YK4Q6UUB6V7FZS3J257LRCCWWL2SBNL6J"}] = {"i128":"200000000"}
+📅 CBS5RNTWPW4X46C5FTOYTEJHXBE4CTHBYJMTUEL5G2XSS7XCEP65WHQZ - Success - Event: PaidOut (paid_out), circle_id: 0, recipient: "GB5XZ4RC3QLH3DUZEJBZ7BRXQQ64XV2HXOMRP7ECXNDQF7XH5PABAVX4", round: 2, amount: "200000000"
+📅 CBS5RNTWPW4X46C5FTOYTEJHXBE4CTHBYJMTUEL5G2XSS7XCEP65WHQZ - Success - Event: Completed (completed), circle_id: 0, total_paid_out: "800000000"
+"200000000"
+
