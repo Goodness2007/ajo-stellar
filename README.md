@@ -2,6 +2,8 @@
 
 **Live demo (testnet):** https://goodness2007.github.io/ajo-stellar/
 
+**Demo video (4 min):** https://goodness2007.github.io/ajo-stellar/ajo_demo.mp4 · **Pitch deck:** [PDF](docs/pitch/ajo-on-stellar-deck.pdf) · [PPTX](docs/pitch/ajo-on-stellar-deck.pptx)
+
 **A rotating savings circle (ajo · esusu · chama · tontine) where a Soroban smart contract, not a trusted collector, holds the money.**
 
 Built for **Stellar Hacks: Full Orbit** (DoraHacks). Everything here runs on **Stellar testnet**. No mainnet, no real funds.
@@ -22,9 +24,13 @@ Built for **Stellar Hacks: Full Orbit** (DoraHacks). Everything here runs on **S
 
 All screenshots are of the real app talking to Stellar testnet (captured with headless Chromium via Playwright).
 
+### Pitch deck
+
+14 slides: the problem with trusted ajo collectors, how the Soroban contract enforces the circle, the live testnet demo, market and roadmap. [PDF](docs/pitch/ajo-on-stellar-deck.pdf) · [PPTX](docs/pitch/ajo-on-stellar-deck.pptx)
+
 ### Demo video
 
-A 4-minute walkthrough of the live app on testnet (1920x1080, silent, burned-in captions): three friends, a real circle, an early payout the contract refuses, a missed payment, and payouts to the right member with explorer proof. Chapters are in [`media/chapters.txt`](media/chapters.txt); thumbnail in [`media/thumbnail.png`](media/thumbnail.png). The mp4 itself (`media/ajo_demo.mp4`) is not committed (`media/*.mp4` is gitignored); it is attached to the submission.
+A 4-minute walkthrough of the live app on testnet (1920x1080, silent, burned-in captions): three friends, a real circle, an early payout the contract refuses, a missed payment, and payouts to the right member with explorer proof. Chapters are in [`media/chapters.txt`](media/chapters.txt); thumbnail in [`media/thumbnail.png`](media/thumbnail.png). Watch it at https://goodness2007.github.io/ajo-stellar/ajo_demo.mp4 (the mp4 is hosted on GitHub Pages rather than committed to `main`).
 
 On-chain proof from the recorded video run (circle #12, test XLM, 60 s rounds):
 
